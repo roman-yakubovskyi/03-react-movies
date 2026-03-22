@@ -1,12 +1,9 @@
-.text {
-    font-size: 16px;
-    text-align: center;
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 12px 16px;
-    border-radius: 6px;
-    border: 1px solid transparent;
-    color: #d32f2f;
-    background-color: #fdecea;
-    border-color: #f5c2c0;
+export interface Movie {
+  id: number;
+  poster_path: string;
+  backdrop_path: string;
+  title: string;
+  overview: string;
+  release_date: string;
+  vote_average: number;
 }

@@ -3,7 +3,7 @@ import SearchBar from '../SearchBar/SearchBar';
 import { useState } from 'react';
 import { Toaster } from 'react-hot-toast';
 import type { Movie } from '../../types/movie';
-import FetchMovies from '../../services/movieService';
+import fetchMovies from '../../services/movieService';
 import MovieGrid from '../MovieGrid/MovieGrid';
 import ErrorMessage from '../ErrorMessage/ErrorMessage';
 import Loader from '../Loader/Loader';
@@ -21,7 +21,7 @@ export default function App() {
       setError(false);
       setLoading(true);
       setMovies([]);
-      const moviesList = await FetchMovies({ query });
+      const moviesList = await fetchMovies({ query });
 
       if (moviesList.length === 0) {
         toast.error('No movies found for your request.');

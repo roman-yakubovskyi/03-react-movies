@@ -17,7 +17,7 @@ interface MoviesResponse {
   total_results: number;
 }
 
-async function FetchMovies({
+async function fetchMovies({
   query,
   page = 1,
 }: FetchMoviesParams): Promise<Movie[]> {
@@ -35,4 +35,4 @@ async function FetchMovies({
   return response.data.results;
 }
 
-export default FetchMovies;
+export default fetchMovies;
